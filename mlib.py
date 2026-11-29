@@ -50,4 +50,17 @@ def mtranspose(matrix):
     rows = len(matrix)
     cols = len(matrix[0])
     return [[matrix[r][c] for r in range(rows)] for c in range(cols)]
+
+def sigmoid(x):
+    if x >= 0:
+        return 1 / (1 + math.exp(-x))
+    else:
+        z = math.exp(x)
+        return z / (1 + z)
+
+def sigmoid_vec(vec):
+    return [sigmoid(v) for v in vec]
+def sigmoid_deriv(x):
+    s = sigmoid(x)
+    return s * (1.0 - s)
 # Micro lib
