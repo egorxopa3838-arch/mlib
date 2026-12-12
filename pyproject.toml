@@ -1,16 +1,16 @@
 [tool.setuptools]
-py-modules = ["mlib"]
+py-modules = ["CodeCube"]
 [build-system]
 requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "mlib"
+name = "CodeCube"
 version = "1.0.4.0.2"
 description = "Micro lib: мои утилиты для Python"
 authors = [
     { name = "Бабанаков Егор Вячеславович", email = "egor.myrland.official@gmail.com" }
 ]
-readme = "README.md" # если у вас есть файл README.md
+readme = "README.md"
 requires-python = ">=3.7"
-license = { text = "MIT" } # или ваша лицензия
+license = { text = "MIT" }
