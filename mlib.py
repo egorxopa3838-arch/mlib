@@ -63,4 +63,4 @@ def sigmoid_vec(vec):
 def sigmoid_deriv(x):
     s = sigmoid(x)
     return s * (1.0 - s)
-# CodeCube
+# CodeCube.py
